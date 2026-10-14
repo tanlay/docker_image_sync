@@ -1,2 +1,1 @@
-registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.20.0
-docker.io/grafana/loki-canary:3.6.12
+apache/dolphinscheduler-standalone-server:3.4.3
